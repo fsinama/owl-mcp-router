@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "${HOME}/projects"],
+      "description": "Read and write files under ~/projects",
+      "keywords": ["files", "directory"]
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}" },
+      "description": "GitHub issues, pull requests and repositories",
+      "idleTimeoutMs": 300000
+    },
+    "skills": {
+      "command": "owl-skill-hub",
+      "args": ["serve"],
+      "description": "Search and load agent skills"
+    }
+  }
+}
